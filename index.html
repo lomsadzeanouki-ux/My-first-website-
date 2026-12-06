@@ -1,12 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ka">
 <head>
-    <meta charset="UTF-8">
-    <title>My First Website</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ani — Front-End Development</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <h1>Hello, World!</h1>
-    <p>My name is Ani.</p>
-    <p>I am learning Front-End Development!</p>
+  <div class="container">
+    <header>
+      <div class="logo">Ani</div>
+      <nav>
+        <a href="#about">შესახებ</a>
+        <a href="#learning">სწავლა</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h1>Hello, World!</h1>
+        <p>My name is Ani. I am learning Front-End Development!</p>
+      </section>
+
+      <section id="learning">
+        <h2>ახლა ვსწავლობ</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>HTML &amp; CSS</h3>
+            <p>პირველი ვებსაიტის აწყობა, სტრუქტურა და სტილები GitHub Pages-ზე.</p>
+          </div>
+          <div class="card">
+            <h3>Front-End</h3>
+            <p>ინტერაქტიული და ადაპტირებული ვებგვერდების შექმნის საფუძვლები.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
