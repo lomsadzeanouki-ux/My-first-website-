@@ -70,3 +70,42 @@ p {
   border-radius: 8px;
   padding: 20px;
 }
+.grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e4e3de;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  color: #181818;
+}
+
+.card p {
+  color: #555550;
+  font-size: 0.95rem;
+}
+
+section {
+  margin-bottom: 36px;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  color: #181818;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+  color: #181818;
+}
